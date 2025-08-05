@@ -1,0 +1,118 @@
+-
+-
+-
+7Be: 53. 12 días  10Be: 1.51 x 106 años
+-
+14C: 5730 años
+-
+-
+-
+-
+-
+-
+26Al: 7.17 x 105 años
+-
+-
+-
+36Cl: 301000 años
+39Ar: 269 años
+40K: 1.277 x 109 años
+48Ca: > 6 x 1018 años
+-
+-
+50V: 1.5 x 1017 años
+50Cr: > 1.8 x 1017 años  51Cr: 27.7025 días
+53Mn: 3.74 x 106 años
+-
+-
+-
+-
+-
+-
+-
+-
+82Se: 1.08 x 1020 años
+-
+78Kr: 2.0 x 1021 años  81Kr: 229000 años  85Kr: 10.756 años
+85Rb: estable  87Rb: 4.81 x 1010 años
+-
+-
+96Zr: 24 x 1018 años
+-
+100Mo: 7.3 x 1018 años
+99Tc: 211100 años
+-
+-
+-
+-
+113Cd: 7.7 x 1015 años  116Cd: 3.0 x 1019 años
+115In: 4.41 x 1014 años
+-
+-
+120Te: 2.2 x 1016 años  123Te: >1 x 1013 años  128Te: 7.2 x 1024 años  130Te: 7.9 x 1020 años
+-
+124Xe: > 4.8 x 1016 años  136Xe: 2.11 x 1021 años
+-
+-
+138La: 1.05 x 1011 años
+142Ce: 5 x 1016 años
+-
+144Nd: 2.29 x 1015 años  150Nd: 1.1 x 1019 años
+147Pr: 2.6234 años
+147Sm: 1.06 x 1011 años  148Sm: 7 x 1015 años  149Sm: 2 x1015 años  151Sm: 90 años
+-
+152Gd: 1.08 x 1014 años  160Gd: ≥ 1.3 x 1021 años
+-
+-
+-
+-
+-
+-
+176Lu: 3.78 x 1010 años
+174Hf: 2 x 1015 años  182Hf: 9 x 106 años
+180mTa: > 2 x 1016 años
+180W: 1.8 x 1018 años
+187Re: 4.12 x 1010 años
+186Os: > 2.0 x 1015 años
+-
+190Pt: 6.5 x 1011 años
+-
+206Hg: 8.15 minutos
+206Tl: 4.199 minutos  207Tl: 4.77 minutos  208Tl: 3.053 minutos  210Tl: 1.3 minutos
+204Pb: 1.4 x 1017 años  210Pb: 22.3 años  211Pb: 36.1 minutos  212Pb: 10.64 horas  214Pb: 26.8 minutos
+209Bi: 1.9 x 1019 años  210Bi: 5.013 días  211Bi: 2.14 minutos  212Bi: 60.55 minutos  214Bi: 19.9 minutos  215Bi: 7.6 minutos
+210Po: 138.376 años  211Po: 0.516 segundos  212Po: 304 nanosegundos  214Po: 164 microsegundos  215Po: 1.781 milisegundos  216Po: 0.15 segundos  218Po: 3.05 minutos
+215At: 0.10 milisegundos  218At: 1.5 segundos  219At: 56 segundos
+218Rn: 0.35 milisegundos  219Rn: 3.96 segundos  220Rn: 55.6 segundos  222Rn: 3.824 días  223Rn: 23.2 minutos
+223Fr: 21.8 minuntos
+223Ra: 11.435 días  224Ra: 3.66 días  226Ra: 1602 años  227Ra: 42.2 minutos  228Ra: 5.7 años
+228Ac: 6.15 horas
+227Th: 18.72 días  228Th: 1.9131 años  230Th: 75380 años  232Th: 1.405 x 1010 años  234Th: 24.10 días
+231Pa: 32760 años  234Pa: 6.70 segundos  234mPa: 1.17 minutos
+234U: 2.455 x 105 años  235U: 7.038 x 108 años  236U: 23.42 x 106 años  238U: 4.468 x 109 años
+-
+244Pu: 8.0 x 107 años
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
